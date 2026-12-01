@@ -533,6 +533,49 @@ export const certificates: Certificate[] = [
       },
     ],
   },
+  {
+    id: 'brin-industry-visit',
+    credentialId: '519D4D132C',
+    title: 'Kunjungan Industri — BRIN',
+    subtitle: 'Sertifikat Implementasi Kurikulum Merdeka (Predikat: SANGAT BAIK)',
+    issuer: 'SMK Negeri 4 Padalarang',
+    partnerBadge: 'BSrE BSSN Electronic Signature',
+    issuedDate: '12 Desember 2024',
+    validUntil: 'Lifetime',
+    totalHours: 'Industry Visit',
+    pageCount: 1,
+    signatory: 'Engkus Kusnadi (Kepala Sekolah) & Sendi Setia Permadie, S.Pd.',
+    pdfUrl: '/pdf/certificate3.pdf',
+    verifyUrl: 'https://sidebar.jabarprov.go.id/v/519D4D132C',
+    description:
+      'Official industrial visit certification to Badan Riset dan Inovasi Nasional (BRIN) as part of the Kurikulum Merdeka P5 Kebekerjaan program, awarded with a "SANGAT BAIK" (Very Good) predicate and digitally signed via BSrE BSSN.',
+    competencies: [
+      'Industry Exposure (BRIN)',
+      'Kurikulum Merdeka (P5 Kebekerjaan)',
+      'Workforce Readiness',
+      'Research & Innovation Culture',
+    ],
+    modules: [
+      {
+        title: '01. Kunjungan Industri ke BRIN',
+        duration: 'Field Visit',
+        summary:
+          'Direct industrial exposure to Badan Riset dan Inovasi Nasional (BRIN) research and innovation environments.',
+      },
+      {
+        title: '02. Projek Penguatan Profil Pelajar Pancasila',
+        duration: 'P5 Kebekerjaan',
+        summary:
+          'Implementation of Kurikulum Merdeka workforce readiness and professional character standards.',
+      },
+      {
+        title: '03. Evaluasi & Sertifikasi Elektronik',
+        duration: 'Sangat Baik',
+        summary:
+          'Completed with Predikat SANGAT BAIK; digitally signed via BSrE BSSN (No. 421.5/670/SMKN4-CADISDIKWIL.VI/X/2024).',
+      },
+    ],
+  },
 ]
 
 export const certificatesEmptyState = {
