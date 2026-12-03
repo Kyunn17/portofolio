@@ -197,11 +197,30 @@ export const projects: Project[] = [
     featureColumns: 1,
     stack: 'Laravel, React, Tailwind CSS, PHP',
     contribution:
-      'Full-stack implementation integrating Laravel REST backend with reactive modern React frontend and state management.',
+      'Early-stage frontend development, such as integrating endpoints into the frontend interface using data fetching.',
     github: 'https://github.com/SaktiArifDwiPutra/CritiPlay',
     live: 'https://critiplay.my.id',
     image: '/images/critiplay.png',
   },
+  {
+    category: 'Fullstack Development',
+    title: 'Trainsmart-Tracker',
+    description: ' gym training guide for beginners: from choosing the right split and building a weekly schedule to logging and reviewing progress TrainSmart started as a learning project to understand how a frontend and a backend talk to each other. The first version was a simple Push/Pull/Legs workout logger. After a full rebuild, it became an app that helps people who dont know how to plan their gym routine.',
+    features: [
+      'Smart split onboarding (Full Body, Upper/Lower, PPL)',
+      'Drag-and-drop weekly schedule builder & auto-recommend',
+      'Daily dashboard with Done & Skip session tracking',
+      'Workout logger for weight, reps, RIR & rest timer',
+      'Weekly volume, consistency & RIR evaluation',
+      'Role-based access (User, Trainer, Admin)',
+    ],
+    featureColumns: 2,
+    stack: 'Laravel, Next, Tailwind CSS',
+    contribution: 'Full-stack implementation integrating Laravel REST backend with reactive modern React frontend and state management.',
+    github: 'https://github.com/kyunn17/TrainSmart-Tracker',
+    live: 'https://trainsmart-tracker.vercel.app/',
+    image: '/images/trainsmart.png',
+  }
 ]
 
 /* ------------------------------------------------------------------ */
